@@ -1,8 +1,8 @@
 {
-  "runs": 146,
-  "generation": 445,
+  "runs": 147,
+  "generation": 448,
   "last_best_strategy_id": "g0-seed-02-event_shadowin",
   "last_best_evaluation_fitness": -4.515261,
-  "last_run_at": "2026-12-22T23:51:03Z",
+  "last_run_at": "2026-12-23T23:44:57Z",
   "stop_reason": "정상 종료"
 }
